@@ -142,42 +142,86 @@
             <a class="inline-link" href="https://github.com/DhruvPathak2406" target="_blank" rel="noreferrer">Browse GitHub <span aria-hidden="true">↗</span></a>
           </div>
           <div class="project-list">
-            <article class="project-card project-cognis">
-              <div class="project-visual visual-cognis" aria-hidden="true">
-                <div class="visual-frame">
-                  <div class="frame-top"><span>COGNIS / SENTRI</span><span>● LIVE SIMULATION</span></div>
-                  <div class="scan-grid"><div class="scan-target"><span></span><i></i><b></b></div><div class="scan-readout"><span>VISION PIPELINE</span><strong>ACTIVE</strong><small>KNOWN / UNKNOWN CLASSIFICATION</small><div class="readout-line"></div><div class="readout-line short"></div></div></div>
-                  <div class="frame-bottom"><span>OPENCV + DEEPFACE</span><span>●●●</span></div>
+            <article class="project-card">
+              <div class="project-visual visual-network" aria-hidden="true">
+                <div class="network-panel">
+                  <div class="visual-caption"><span>BLINDSPOT / NETWORK MODEL</span><span>PARTIALLY OBSERVABLE</span></div>
+                  <svg class="network-graph" viewBox="0 0 420 190" role="presentation">
+                    <path d="M48 96 128 47 205 78 290 35 370 86M48 96 121 150 205 78 284 145 370 86M128 47 121 150M290 35 284 145M205 78 284 145" fill="none" stroke="#49634b" stroke-width="1"/>
+                    <path d="M48 96 128 47 205 78M205 78 290 35 370 86" fill="none" stroke="#c7ff54" stroke-opacity=".65" stroke-width="1"/>
+                    <g fill="#0b100f" stroke="#c7ff54" stroke-width="2">
+                      <circle cx="48" cy="96" r="6"/><circle cx="128" cy="47" r="6"/><circle cx="205" cy="78" r="8"/>
+                      <circle cx="121" cy="150" r="6"/><circle cx="290" cy="35" r="6"/><circle cx="284" cy="145" r="6"/><circle cx="370" cy="86" r="6"/>
+                    </g>
+                  </svg>
+                  <div class="visual-caption"><span>BELIEF MODEL</span><span>DISCOVERY ACTIONS</span></div>
                 </div>
               </div>
               <div class="project-info">
-                <div class="project-kicker"><span>01</span> / COMPUTER VISION</div>
-                <h3>Cognis Sentri</h3>
-                <p>An AI-powered surveillance prototype combining face recognition with threat assessment. Built a known/unknown classification pipeline and simulated real-time alerts with buzzer and LED responses.</p>
-                <ul class="project-tags"><li>OpenCV</li><li>DeepFace</li><li>Reinforcement Learning</li><li>JavaScript</li></ul>
-                <a class="project-link" href="https://github.com/DhruvPathak2406/Cognis-Sentri" target="_blank" rel="noreferrer">View Cognis Sentri on GitHub <span aria-hidden="true">↗</span></a>
+                <div class="project-kicker"><span>01</span> / NETWORK RECONNAISSANCE</div>
+                <h3>BlindSpot</h3>
+                <ul class="project-details">
+                  <li>Developed an adaptive network reconnaissance platform that models partially observable networks and prioritises discovery actions under constrained reconnaissance budgets.</li>
+                  <li>Implemented Bayesian belief modelling and entropy-based information gain to quantify network uncertainty and optimise host, port, service, and topology discovery.</li>
+                  <li>Integrated contextual bandits and reinforcement learning for adaptive reconnaissance, benchmarking performance against random and fixed-order reconnaissance strategies.</li>
+                  <li>Built an interactive web dashboard for network visualisation, reconnaissance monitoring, and performance analysis.</li>
+                </ul>
+                <ul class="project-tags"><li>Python</li><li>NetworkX</li><li>NumPy</li><li>Pandas</li><li>Bayesian Inference</li><li>Reinforcement Learning</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
               </div>
             </article>
-            <article class="project-card project-forecast">
-              <div class="project-visual visual-forecast" aria-hidden="true">
-                <div class="chart-window">
-                  <div class="chart-caption"><span>FORECASTX / MODEL OUTPUT</span><span>ENSEMBLE</span></div>
-                  <div class="chart-stat"><strong>LONG-TERM</strong><span>MODEL SIGNAL</span></div>
-                  <svg viewBox="0 0 520 190" preserveAspectRatio="none" role="presentation">
-                    <defs><linearGradient id="chart-fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#c7ff54" stop-opacity=".19"/><stop offset="1" stop-color="#c7ff54" stop-opacity="0"/></linearGradient></defs>
-                    <path d="M0 156 C30 148 34 162 63 135 S101 145 125 121 S160 130 186 110 S222 121 246 94 S281 106 310 81 S350 91 370 66 S411 80 438 49 S481 58 520 21 L520 190 L0 190Z" fill="url(#chart-fill)"/>
-                    <path d="M0 156 C30 148 34 162 63 135 S101 145 125 121 S160 130 186 110 S222 121 246 94 S281 106 310 81 S350 91 370 66 S411 80 438 49 S481 58 520 21" fill="none" stroke="#c7ff54" stroke-width="2"/>
-                    <path d="M0 172 C30 166 48 173 72 156 S114 158 140 145 S181 152 207 132 S247 141 273 119 S312 133 340 106 S378 121 406 94 S450 104 478 78 S499 80 520 65" fill="none" stroke="#536057" stroke-width="1" stroke-dasharray="4 6"/>
-                  </svg>
-                  <div class="chart-axis"><span>DATA → FEATURES → FORECAST</span><span>REAL-TIME DATA</span></div>
+            <article class="project-card">
+              <div class="project-visual visual-screening" aria-hidden="true">
+                <div class="screening-panel">
+                  <div class="visual-caption"><span>ROOM-40 / LOCAL SCREENING</span><span>BROWSER EXTENSION</span></div>
+                  <div class="screening-flow">
+                    <span>CHATGPT PROMPT</span><i aria-hidden="true">→</i><span>PYTHON SERVICE</span>
+                  </div>
+                  <div class="screening-records">
+                    <span>RULE-BASED SCREENING</span>
+                    <span>SIMULATED WARNING ESCALATION</span>
+                    <span>SQLITE EVENT LOG</span>
+                    <span>JSON ACTIVITY REPORT</span>
+                  </div>
+                  <div class="visual-caption"><span>PROMPT CONTENTS NOT INTENTIONALLY RETAINED</span></div>
                 </div>
               </div>
               <div class="project-info">
-                <div class="project-kicker"><span>02</span> / MACHINE LEARNING</div>
-                <h3>ForecastX</h3>
-                <p>A stock-price forecasting system for long-term analysis, using financial data and an ensemble of Random Forest and XGBoost models in a scalable data-to-visualization pipeline.</p>
-                <ul class="project-tags"><li>Python</li><li>Scikit-learn</li><li>XGBoost</li><li>yFinance</li></ul>
-                <a class="project-link" href="https://github.com/DhruvPathak2406/ForecastX" target="_blank" rel="noreferrer">View ForecastX on GitHub <span aria-hidden="true">↗</span></a>
+                <div class="project-kicker"><span>02</span> / BROWSER SECURITY</div>
+                <h3>Room-40</h3>
+                <ul class="project-details">
+                  <li>Developed a browser extension for detecting potential prompt injection attempts and credential exposure patterns in ChatGPT prompts.</li>
+                  <li>Implemented a local Python screening service that evaluates intercepted prompt submissions using rule-based detection mechanisms before allowing submission.</li>
+                  <li>Integrated SQLite-based security event logging, simulated warning escalation, and JSON activity reporting without intentionally retaining prompt contents.</li>
+                  <li>Built automated Python and browser integration tests to validate detection workflows, submission handling, activity reporting, and service-unavailability scenarios.</li>
+                </ul>
+                <ul class="project-tags"><li>Python</li><li>JavaScript</li><li>Chrome Extensions API</li><li>SQLite</li><li>HTML</li><li>CSS</li></ul>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-visual visual-air" aria-hidden="true">
+                <div class="air-panel">
+                  <div class="visual-caption"><span>ASPHALT-AIR / ENVIRONMENTAL MONITORING</span><span>PM2.5</span></div>
+                  <svg class="air-map" viewBox="0 0 420 190" role="presentation">
+                    <path d="m55 36 42-11 38 18 31-4 27 24 38-7 23 19 39-2 28 24-9 23-26 8-17 26-38-9-24 13-34-18-28 9-22-20-32 4-17-25-31-8-12-27 21-18Z" fill="#101b15" stroke="#536b4a" stroke-width="1.5"/>
+                    <path d="m72 45 45 33 67-15 41 31 68-1M97 78l-8 43 50 17 45-15 41 30M184 63l-5 60 58 31M225 94l68-1 27 24" fill="none" stroke="#50634a" stroke-width="1"/>
+                    <g fill="#c7ff54">
+                      <circle cx="116" cy="78" r="5" opacity=".8"/><circle cx="184" cy="63" r="7" opacity=".66"/>
+                      <circle cx="225" cy="94" r="10" opacity=".48"/><circle cx="141" cy="138" r="6" opacity=".58"/>
+                      <circle cx="293" cy="93" r="5" opacity=".72"/>
+                    </g>
+                  </svg>
+                  <div class="visual-caption"><span>HOTSPOT PRIORITY</span><span>SEVERITY / PERSISTENCE</span></div>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-kicker"><span>03</span> / ENVIRONMENTAL DATA</div>
+                <h3>Asphalt-Air</h3>
+                <ul class="project-details">
+                  <li>Developed an environmental monitoring platform to analyse PM2.5 pollution patterns and identify geographical hotspots using environmental datasets.</li>
+                  <li>Implemented geospatial hotspot identification and severity-based prioritisation using normalised pollution concentrations and persistence metrics.</li>
+                  <li>Built an interactive web dashboard featuring geospatial heatmaps, pollution visualisations, and ranked hotspot insights for data-driven environmental monitoring.</li>
+                </ul>
+                <ul class="project-tags"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Leaflet</li></ul>
               </div>
             </article>
           </div>
@@ -227,7 +271,7 @@
                   <span class="timeline-mark"></span>
                   <div class="timeline-date">AI / ML · 2025—2026</div>
                   <h3>Cutting Edge Visionaries · Executive</h3>
-                  <p>Participated in the Genesis AI/ML Bootcamp, where ForecastX placed runner-up, while supporting the team's day-to-day operations.</p>
+                  <p>Participated in the Genesis AI/ML Bootcamp while supporting the team's day-to-day operations.</p>
                 </article>
               </div>
             </div>
